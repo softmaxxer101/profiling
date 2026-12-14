@@ -91,4 +91,6 @@ The final NCU command assumes installation at `/usr/bin/ncu`, as requested. If l
 
 ## Git publication
 
-Commit hash and push status will be recorded here after the E0 changes are committed and the push result is known.
+- E0 commit: `9cc2c78701165d4dc4252af195cec070cc7a0dac` (`Add E0 inference performance lab infrastructure`).
+- Push: succeeded to `origin/main`; remote `refs/heads/main` reports the same commit.
+- The initial push omitted empty `docs/` and `src/` directory markers because they were not staged; those placeholders are included in a follow-up commit to retain the complete requested structure.
