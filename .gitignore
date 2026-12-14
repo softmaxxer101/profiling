@@ -1,0 +1,42 @@
+# Python and local environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.env
+.python-version
+
+# Model weights and Hugging Face downloads
+models/
+checkpoints/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.gguf
+/.cache/
+
+# Experiment outputs and profiler artifacts
+experiments/logs/*
+!experiments/logs/.gitkeep
+experiments/results/*
+!experiments/results/.gitkeep
+reports/nsys/*
+!reports/nsys/.gitkeep
+reports/ncu/*
+!reports/ncu/.gitkeep
+tmp/profiler/*
+!tmp/profiler/.gitkeep
+*.nsys-rep
+*.qdrep
+*.sqlite
+*.ncu-rep
+*.prof
+*.trace
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
